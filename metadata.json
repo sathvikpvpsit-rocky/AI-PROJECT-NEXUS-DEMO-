@@ -1,0 +1,6 @@
+{
+  "name": "Research Nexus",
+  "description": "Explore and research assistant for intelligent literature discovery, structured paper summarization, citation formatting, topic exploration, and knowledge organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
